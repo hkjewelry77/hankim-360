@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orbitvu>
+ <properties>
+  <property type="text" name="name">26.07.12 반지</property>
+  <property type="text" name="author">kim soung min</property>
+  <property type="text" name="description"></property>
+  <property type="text" name="date">2026-07-12 06:54:55</property>
+  <property type="text" name="sku">26.07.12 반지</property>
+  <property type="text" name="Category 1"></property>
+  <property type="text" name="Category 2"></property>
+ </properties>
+ <sequence3d vangles="1" hangles="12" name="a_">
+  <scales>
+   <scale height="4483" rows="5" tile_width="961" tile_height="897" width="6725" cols="7" value="100.0"/>
+   <scale height="2241" rows="3" tile_width="841" tile_height="747" width="3362" cols="4" value="50.0"/>
+   <scale height="1120" rows="2" tile_width="841" tile_height="560" width="1681" cols="2" value="25.0"/>
+   <scale height="682" rows="1" tile_width="1024" tile_height="682" width="1024" cols="1" value="15.2"/>
+   <scale height="511" rows="1" tile_width="768" tile_height="511" width="768" cols="1" value="11.4"/>
+   <scale height="341" rows="1" tile_width="512" tile_height="341" width="512" cols="1" value="7.6"/>
+   <scale height="170" rows="1" tile_width="256" tile_height="170" width="256" cols="1" value="3.8"/>
+   <scale height="85" rows="1" tile_width="128" tile_height="85" width="128" cols="1" value="1.9"/>
+  </scales>
+  <images maxWidth="6725" ext="jpg" maxHeight="4483" name="a_"/>
+ </sequence3d>
+</orbitvu>
